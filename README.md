@@ -26,12 +26,16 @@ Run the program and confirm you get the topic publishing that data you want it t
 ![alt text](rosbot-xl-sim.png)
 
 Terminal 1.
+```
 source ~/ros2_ws/install/setup.bash
 ros2 run wheel_velocities_publisher wheel_velocities_publisher
+```
 
 Termainal 2.
+```
 source ~/ros2_ws/install/setup.bash
 ros2 topic echo /wheel_speed
+```
 
 ### Part 2
 
@@ -45,12 +49,16 @@ Create a launch kinematic_model.launch.py file that starts the wheel_velocities_
 ![alt text](eight_trajectory_waypoints.png)
 
 Terminal 1.
+```
 source ~/ros2_ws/install/setup.bash
 ros2 launch rosbot_xl_gazebo simulation.launch.py
+```
 
 Terminal 2.
+```
 source ~/ros2_ws/install/setup.bash
 ros2 launch kinematic_model kinematic_model.launch.py
+```
 
 ## Task 2 Motion in the absolute frame
 
@@ -88,12 +96,16 @@ Create a launch file called eight_trajectory.launch.py that starts the kinematic
 
 
 Terminal 1.
+```
 source ~/ros2_ws/install/setup.bash
 ros2 launch rosbot_xl_gazebo simulation.launch.py
+```
 
 Terminal 2.
+```
 source ~/ros2_ws/install/setup.bash
 ros2 launch eight_trajectory eight_trajectory.launch.py
+```
 
 ## Helper
 Try to pub /cmdvel at 10Hz for 1 second
